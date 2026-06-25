@@ -1,0 +1,86 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+    transition: all 15000ms ease-in-out ;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../assets/Fonts/product-sans/Product\ Sans\ Regular.ttf);
+}
+body{
+    overflow: hidden;
+}
+#sun_moon_conatiner{
+    width: 100vw;
+    height: 100vh;
+    background-image: url(../../assets/Images/LeftMountainNight.png),url(../../assets/Images/moon.png),url(../../assets/Images/LeftSmallMountainNight.png),url(../../assets/Images/sunlight.png),url(../../assets/Images/RightSmallMountainNight.png),url(../../assets/Images/RightMountainNight.png),url(../../assets/Images/space.png);
+    background-size: 50%,20%,50%,8%,50%,50%,100% 100%;
+    background-position: 0% 100%,-2% 0%,30% 100%,50% 100%,55% 100%,100% 100%,0% 0%;
+    background-repeat: no-repeat;
+}
+#login_page_container:hover+#sun_moon_conatiner{
+    background-image: url(../../assets/Images/LeftMountainDay.png),url(../../assets/Images/moon.png),url(../../assets/Images/LeftSmallMountainDay.png),url(../../assets/Images/sunlight.png),url(../../assets/Images/RightSmallMountainDay.png),url(../../assets/Images/RightMountainDay.png),url(../../assets/Images/sky.png);
+    background-size: 50%,0%,50%,20%,50%,50%,100% 100%;
+    background-position: -25% 120%,15% 40%,5% 120%,95% -12%,85% 120%,120% 120%,100% 100%;
+}
+#login_page_container{
+    width: 30vw;
+    height: 40vh;
+    position: absolute;
+    left: 35vw;
+    top: 30vh;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    border: 0.2vw solid white;
+    border-radius: 5vw;
+    backdrop-filter: blur(10px);
+    background-color: transparent;
+}
+.inputboxes_buttons{
+    font-size: 1.75vw;
+    outline: none;
+    border: none;
+    padding-left: 0.5vw;
+    background-color: transparent;
+    border-bottom: 0.25vw solid white;
+}
+.inputboxes_buttons::placeholder{
+    color: white;
+}
+#heading{
+    font-size: 4vw;
+    font-weight: bold;
+    color: white;
+}
+#login_button{
+    font-size: 2vw;
+    border: none;
+    outline: none;
+    font-weight: bold;
+    padding: 0.1vw 0.55vw;
+    border-radius: 0.75vw;
+    cursor: pointer;   
+}
+#login_page_container:hover{
+    color: black;
+    text-shadow: 0px 0px 10px white,0px 0px 20px white,0px 0px 30px white,0px 0px 40px white,0px 0px 50px white,0px 0px 60px white,0px 0px 70px white,0px 0px 80px white;
+}
+#login_button:hover{
+    animation: toAnimateLoginButton 500ms linear infinite  alternate both;
+}
+@keyframes toAnimateLoginButton{
+    form{
+        transform: skew(0deg);
+    }
+    50%{
+        transform: skew(45deg,45deg);
+    }
+    to{
+        transform: skew(-45deg,-45deg);
+    }
+}
